@@ -2,7 +2,8 @@ Remember the frontmatter on top of each file.
 
 Required fields are:
 - `title`: The title of the page
-- `label`: The label of the page _(not required on top level pages, e.g., Resources, if title and label are the same only title will display)_
+- `label`: The label of the page 
+   *_(not required on top level pages, e.g., Resources, if title and label are the same only title will display)_
 
 Non-required fields are:
 - `tabs`: An array of the page tabs (in the desired order)
