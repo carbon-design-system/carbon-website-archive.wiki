@@ -1,5 +1,3 @@
-## Writing content
-
 Remember the frontmatter on top of each file.
 
 Required fields are:
