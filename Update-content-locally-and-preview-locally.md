@@ -1,4 +1,4 @@
-**Note:** Full steps to fork the repo and install what you need to run the site locally can be found here: https://github.com/IBM/design-system-website/wiki/Updating-content-on-carbondesignsystem.com
+**Note:** Full steps to fork the repo and install what you need to run the site locally can be found here: https://github.com/carbon-design-system/carbon-website/wiki/Updating-content-on-carbondesignsystem.com
 
 ## View site locally
 * Open up VSCode
