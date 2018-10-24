@@ -2,11 +2,11 @@
 2. Copy component folder from /content/components to /experimental
 3. Delete images folder and style.md (to be added later by designers)
 4. Update usage.md file 
-    1. Update heading to Experimental 
+    1. Update heading label to Experimental 
     2. Remove style from tabs
     3. Remove any image references
 5. Update code.md file 
-    1. Update heading to Experimental 
+    1. Update heading label to Experimental 
     2. Remove style from tabs
     3. Remove react, angular and codepen props
     4. Add experimental=“true”
