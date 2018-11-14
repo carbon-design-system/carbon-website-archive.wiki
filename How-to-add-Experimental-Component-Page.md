@@ -13,6 +13,7 @@
 6. Update navigation `/data/navigation/navigation.json`
 7. Update Component status `/data/components.json`
 
+
 If there is html changes:  
 1. Run `gulp html:source -e` in carbon-components
 2. Copy html from `/html/` to '/src/html/'
