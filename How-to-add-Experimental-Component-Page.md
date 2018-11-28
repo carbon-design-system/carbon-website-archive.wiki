@@ -17,5 +17,5 @@
 
 If there are html changes:  
 1. Run `gulp html:source -e` in carbon-components repo
-2. Copy html from `/html/` to `/src/html/`
+2. Copy html of the component from `/html/` to `/src/html/`
    1. You will need to make a new folder and file for the experimental html
