@@ -5,9 +5,9 @@
 For anyone interested in contributing to the Carbon Design System website, we follow a set of standardized guidelines to ensure consistency across the site. 
 
 1. Read these production guidelines for best practices. 
-2. Look over our [markdown cheatsheet](https://github.com/carbon-design-system/design-system-website/wiki/Markdown-cheatsheet) for how to properly style content. 
+2. Look over our [markdown cheatsheet](https://github.com/carbon-design-system/carbon-website/wiki/Markdown-cheatsheet) for how to properly style content. 
 2. Create your content, images, etc. 
-3. Read our [guide](https://github.com/carbon-design-system/design-system-website/wiki/Updating-content-on-carbondesignsystem.com) for how to create a PR to Carbon's `design-system-website` repo. 
+3. Read our [guide](https://github.com/carbon-design-system/carbon-website/wiki/Updating-content-on-carbondesignsystem.com) for how to create a PR to Carbon's `design-system-website` repo. 
 
 
 # Creating content
