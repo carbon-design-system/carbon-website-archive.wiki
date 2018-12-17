@@ -24,6 +24,8 @@ The website is written in markdown, which makes it easy for anyone to contribute
 
 > **Pro-tip**: Remember to use _quotation marks_ (“ ”) instead of _inch marks_ (" ") 
 
+----------------
+
 # Creating images
 ## Sizes
 We support three image sizes based on type:
@@ -90,6 +92,7 @@ Style > Layer > Overview
 
 `![alt text goes here](image URL goes here)`
 
+----------------
 
 # Creating content for component pages
 Each component page is divided into three tabs, Code, Usage, and Style, and differs in content given the section:
