@@ -8,14 +8,14 @@ For anyone interested in contributing to the Carbon Design System website, we fo
 3. Submit a PR to the `carbon-website`. Checkout our [how-to guide](https://github.com/carbon-design-system/carbon-website/wiki/Updating-content-on-carbondesignsystem.com) for help.
 
 ### Index
-* [Writing content](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines/_edit#writing-content)
-* [Creating images](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines/_edit#creating-images)
+* [Writing content](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines/#writing-content)
+* [Creating images](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines/#creating-images)
    * [Sizes](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#sizes)
    * [File types](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#file-type)
    * [Exporting images](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#exporting-png-and-svg)
    * [Naming conventions](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#naming-conventions)
    * [Accessibility](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#accessibility)
-* [Creating content for component pages](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines/_edit#creating-content-for-component-pages)
+* [Creating content for component pages](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines/#creating-content-for-component-pages)
    * [Code tab](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#code-tab)
    * [Usage tab](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#usage-tab)
    * [Style tab](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#style-tab)
