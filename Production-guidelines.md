@@ -44,7 +44,7 @@ We support three image sizes based on type:
 | 736    | Full width image       |
 | 1120    | Wide format images and larger components (Ex. Data Tables)      |
 
-Images should have white background. When presenting components on Gray 10 themes, use a 16px white border on images so it doesn't blend into webpage background. 
+Images should have white background. When presenting components on Gray 10 theme, use a 16px white border on the image so it doesn't blend into webpage background. 
 
 The artwork in an image does not have to fill the full image size. White space is ok but the artwork should always be centered aligned on the image. If there is excessive or limited white space consider using a different size. 
 
