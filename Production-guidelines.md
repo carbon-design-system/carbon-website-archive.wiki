@@ -38,13 +38,15 @@ The website is written in markdown, which makes it easy for anyone to contribute
 ## Sizes
 We support three image sizes based on type:
 
-| SIZE (PX)  | TYPE | 
+| SIZE (PX) | TYPE | 
 |------- |---------|
-| 290    | Half width image, small components (Ex. Buttons), and cropped images  |
-| 604    | Full width image       |
-| 894    | Wide format images and larger components (Ex. Data Tables)      |
+| 544    | Half width image, small components (Ex. Buttons), and cropped images  |
+| 736    | Full width image       |
+| 1120    | Wide format images and larger components (Ex. Data Tables)      |
 
-The artwork in an image does not have to fill the full image size. White space is ok but the artwork should always be centered aligned on the image. If there is excessive or limited white space consider using a different size.
+Images should have white background. When presenting components on Gray 10 themes, use a 16px white border on images so it doesn't blend into webpage background. 
+
+The artwork in an image does not have to fill the full image size. White space is ok but the artwork should always be centered aligned on the image. If there is excessive or limited white space consider using a different size. 
 
 > **Pro-tip:** Two half width images (290px) can be arranged side by side to give the appearance of a full image. This allows images to stack a responsive breakpoints without having to generate two sets of images. 
 
