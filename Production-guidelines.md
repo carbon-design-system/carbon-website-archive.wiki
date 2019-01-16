@@ -36,13 +36,20 @@ The website is written in markdown, which makes it easy for anyone to contribute
 
 # Creating images
 ## Sizes
-We support three image sizes based on type:
+We support four image sizes based on type:
 
 | SIZE (PX) | TYPE | 
 |------- |---------|
-| 544    | Half width image, small components (Ex. Buttons), and cropped images  |
+| 352    | Half width image, ex-small components. Usually a 2 up do/don't pair.|
+| 448    | Half width image, small components (Ex. Buttons), and cropped images  |
 | 736    | Full width image       |
 | 1120    | Wide format images and larger components (Ex. Data Tables)      |
+
+**Final decision: export images at largest size an image would ever appear. We have 4 different image sizes: `lg`, `md`, `sm`, `xs`
+### `lg: 1120px`
+### `md: 736px`
+### `sm: 448px`
+### `xs: 352px`
 
 Images should have white background. When presenting components on Gray 10 theme, use a 16px white border on the image so it doesn't blend into webpage background. 
 
