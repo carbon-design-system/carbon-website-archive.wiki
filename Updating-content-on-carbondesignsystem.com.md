@@ -9,9 +9,9 @@ So don't feel bad about feeling a bit overwhelmed! Hopefully these instructions 
 ## **Table of contents:**
 
 - **[Step 0: Setup your machine](#step-0-setup-your-machine)**
+  - [Install Homebrew](#install-homebrew)
+  - [Install Yarn](#install-yarn)
   - [[Optional] Install VS Code](#optional-install-vs-code)
-  - [[Optional] Install Homebrew](#optional-install-homebrew)
-  - [[Optional] Install Yarn](#optional-install-yarn)
 - **[Step 1: Get a local version of the GitHub repo on your computer](#step-1-get-a-local-version-of-the-github-repo-on-your-computer)**
   - [Deleting a repo](#deleting-a-repo)
   - [Forking and cloning a repo](#forking-and-cloning-a-repo)
@@ -28,7 +28,7 @@ So don't feel bad about feeling a bit overwhelmed! Hopefully these instructions 
 
 ## Step 0: Setup your machine
 
-Before getting started, you will need to install some of the tools we use to build the website. These tools also can be used to contribute to some of our other projects, as well! To start off, you'll want to install a version of Node.js and `npm`. These are the two powerhouse tools that drive most of the work we do in JavaScript.
+Before getting started, you will need to install some of the tools we use to build the website. These tools also can be used to contribute to some of our other projects, as well! To start off, you'll want to install a version of Node.js `npm`, and `yarn`. These are the powerhouse tools that drive most of the work we do in JavaScript.
 
 While you can install Node.js directly from [their website](https://nodejs.org/en/), we recommend using a tool called [`nvm`](https://github.com/creationix/nvm#install-script). Node.js can change versions multiple times in a year, and this tool helps to easily update to the latest version.
 
@@ -68,6 +68,27 @@ nvm alias default v8
 This will install Node.js v8.x and alias is as your default Node.js version.
 
 Now, each time you open the terminal you should be able to run the command `node -v` and see an output that `v8.x.y`. In addition to installing Node.js and the `node` command, this work will also install the `npm` tool for you to use in the terminal.
+
+To find out how to install Yarn, head to [this section]().
+
+### Install Homebrew
+
+[Homebrew](https://brew.sh/) is a tool used for installing software on MacOS machines. Installing this on your machine is completely optional, but it can make it easier to install other tools that might be relevant while working on our projects. To install Homebrew, you can run the following command in your terminal:
+
+```bash
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+### Install Yarn
+
+[Yarn](https://yarnpkg.com/en/) is an alternative to the `npm` we use for the website. You can install Yarn by using Homebrew, or by following their install instructions [here](https://yarnpkg.com/en/docs/install#alternatives-stable).
+
+If you're using homebrew, you can install Yarn by running:
+
+```bash
+brew install yarn --without-node
+```
+
 
 ### [Optional] Install VS Code
 
@@ -121,24 +142,6 @@ Using the `GITHUB PULL REQUESTS` section, you can view all the Pull Requests on 
 ![screen shot 2018-09-14 at 11 09 21 am](https://user-images.githubusercontent.com/3901764/45561972-a4e00d80-b80e-11e8-9c8b-e8e5e27552b6.png)
 
 If you would like to view the changes on your computer, you can click the `Checkout` button for it to checkout the specific Pull Request that you are viewing. Clicking this button will allow you to view all the changed files on your machine by going back to the explorer tab (first icon from the top). When you're done looking at the changes, you can re-visit the Pull Request you checked out and click `Exit Review Mode`.
-
-### [Optional] Install Homebrew
-
-[Homebrew](https://brew.sh/) is a tool used for installing software on MacOS machines. Installing this on your machine is completely optional, but it can make it easier to install other tools that might be relevant while working on our projects. To install Homebrew, you can run the following command in your terminal:
-
-```bash
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
-
-### [Optional] Install Yarn
-
-[Yarn](https://yarnpkg.com/en/) is an alternative to the `npm` we use for the website. Installing this is completely optional, but it can help when contributing to other projects that we develop. You can install Yarn by using Homebrew, or by following their install instructions [here](https://yarnpkg.com/en/docs/install#alternatives-stable).
-
-If you're using homebrew, you can install Yarn by running:
-
-```bash
-brew install yarn --without-node
-```
 
 ## Step 1: Get a local version of the GitHub repo on your computer
 
@@ -203,7 +206,7 @@ To check which branch you are in at any point, you type `git branch` in the term
 Keep the branch names short and sweet, and with no spaces.
 
 2. Type in `git branch` again to make sure you're in the correct branch.
-3. Type in `npm run dev` again to run the website locally from your branch. Navigate to `localhost:3000` in your browser to see it live.
+3. Type in `yarn dev` again to run the website locally from your branch. Navigate to `localhost:8000` in your browser to see it live.
 
 ## Step 4: Updating content
 
