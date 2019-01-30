@@ -7,23 +7,24 @@ So don't feel bad about feeling a bit overwhelmed! Hopefully these instructions 
 ![go time](https://media.giphy.com/media/yaR8Dux1s0fAI/giphy.gif?response_id=5924651c8251e39f11e838c1)
 
 ## **Table of contents:**
-* **[Step 0: Setup your machine](#step-0-setup-your-machine)**
-  * [[Optional] Install VS Code](#optional-install-vs-code)
-  * [[Optional] Install Homebrew](#optional-install-homebrew)
-  * [[Optional] Install Yarn](#optional-install-yarn)
-* **[Step 1: Get a local version of the GitHub repo on your computer](#step-1-get-a-local-version-of-the-github-repo-on-your-computer)**
-  * [Deleting a repo](#deleting-a-repo)
-  * [Forking and cloning a repo](#forking-and-cloning-a-repo)
-* **[Step 2: Install all the necessary dependencies and run the website locally](#step-2-install-all-the-necessary-dependencies-and-run-the-website-locally)**
-* **[Step 3: Creating and working from a branch](#step-3-creating-and-working-from-a-branch)**
-  * [Check which branch you're currently in](#check-which-branch-youre-currently-in)
-  * [Create a new branch](#create-a-new-branch)
-* **[Step 4: Updating content](#step-4-updating-content)**
-* **[Step 5: Creating a Pull Request](#step-5-creating-a-pull-request)**
-* **[Step 6: Updating your repo and your branch](#step-6-updating-your-repo-and-your-branch)**
-  * [Dealing with merge conflicts](#dealing-with-merge-conflicts)
-* **[Step 7: Making more changes](#step-7-making-more-changes)**
-* **[Terminal cheatsheet](#terminal-cheatsheet)**
+
+- **[Step 0: Setup your machine](#step-0-setup-your-machine)**
+  - [[Optional] Install VS Code](#optional-install-vs-code)
+  - [[Optional] Install Homebrew](#optional-install-homebrew)
+  - [[Optional] Install Yarn](#optional-install-yarn)
+- **[Step 1: Get a local version of the GitHub repo on your computer](#step-1-get-a-local-version-of-the-github-repo-on-your-computer)**
+  - [Deleting a repo](#deleting-a-repo)
+  - [Forking and cloning a repo](#forking-and-cloning-a-repo)
+- **[Step 2: Install all the necessary dependencies and run the website locally](#step-2-install-all-the-necessary-dependencies-and-run-the-website-locally)**
+- **[Step 3: Creating and working from a branch](#step-3-creating-and-working-from-a-branch)**
+  - [Check which branch you're currently in](#check-which-branch-youre-currently-in)
+  - [Create a new branch](#create-a-new-branch)
+- **[Step 4: Updating content](#step-4-updating-content)**
+- **[Step 5: Creating a Pull Request](#step-5-creating-a-pull-request)**
+- **[Step 6: Updating your repo and your branch](#step-6-updating-your-repo-and-your-branch)**
+  - [Dealing with merge conflicts](#dealing-with-merge-conflicts)
+- **[Step 7: Making more changes](#step-7-making-more-changes)**
+- **[Terminal cheatsheet](#terminal-cheatsheet)**
 
 ## Step 0: Setup your machine
 
@@ -121,7 +122,6 @@ Using the `GITHUB PULL REQUESTS` section, you can view all the Pull Requests on 
 
 If you would like to view the changes on your computer, you can click the `Checkout` button for it to checkout the specific Pull Request that you are viewing. Clicking this button will allow you to view all the changed files on your machine by going back to the explorer tab (first icon from the top). When you're done looking at the changes, you can re-visit the Pull Request you checked out and click `Exit Review Mode`.
 
-
 ### [Optional] Install Homebrew
 
 [Homebrew](https://brew.sh/) is a tool used for installing software on MacOS machines. Installing this on your machine is completely optional, but it can make it easier to install other tools that might be relevant while working on our projects. To install Homebrew, you can run the following command in your terminal:
@@ -132,7 +132,7 @@ If you would like to view the changes on your computer, you can click the `Check
 
 ### [Optional] Install Yarn
 
-[Yarn](https://yarnpkg.com/en/) is an alternative to the `npm` we use for the website. Installing this is completely optional, but it can help when contributing to other projects that we develop. You can install Yarn by using Homebrew, or by following their install instructions [here](https://yarnpkg.com/en/docs/install#alternatives-stable). 
+[Yarn](https://yarnpkg.com/en/) is an alternative to the `npm` we use for the website. Installing this is completely optional, but it can help when contributing to other projects that we develop. You can install Yarn by using Homebrew, or by following their install instructions [here](https://yarnpkg.com/en/docs/install#alternatives-stable).
 
 If you're using homebrew, you can install Yarn by running:
 
@@ -178,10 +178,11 @@ This will bring you to your personal fork of the repo.
 
 ## Step 2: Install all the necessary dependencies and run the website locally
 
-1. Make sure you're in the `design-system-website` folder in your terminal, and run the command `npm install`. This will install all the necessary dependencies that the website need to run properly. This might take a while.
-2. If that was successful, you should be able to run the website locally now by running the command `npm run dev`.
-3. Go to the URL `http://localhost:3000` in your browser to see the website. To stop the server in the terminal, you can press `CTRL + C`.
-4. You will also need to set the remote URL for your local repo, so GitHub knows that you want to connect to the original website repo. In your terminal type the following:
+1. Make sure you're in the `design-system-website` folder in your terminal, and run the command `yarn`. This will install all the necessary dependencies that the website need to run properly. This might take a while.
+- Build the website addons package. `cd packages/addons-website` and `yarn build`
+- If that was successful, you should be able to run the website locally now by going back to the root folder `cd ../../` and running the command `yarn dev`.
+- Go to the URL `http://localhost:8000` in your browser to see the website. To stop the server in the terminal, you can press `CTRL + C`.
+- You will also need to set the remote URL for your local repo, so GitHub knows that you want to connect to the original website repo. In your terminal type the following:
 
 `git remote add upstream git@github.com:carbon-design-system/design-system-website.git`
 
@@ -191,7 +192,7 @@ Before you make a change or content update, you need to make sure that you're wo
 
 #### Check which branch you're currently in
 
-To check which branch you are in at any point, you type `git branch` in the terminal. This will show a list of all your branches with an * next to the branch you're currently in.
+To check which branch you are in at any point, you type `git branch` in the terminal. This will show a list of all your branches with an \* next to the branch you're currently in.
 
 #### Create a new branch
 
@@ -268,8 +269,8 @@ Switch back to your branch, and **add** and **commit** the changes you made.
 
 #### Dealing with merge conflicts
 
-1. After doing `git rebase master` and a merge conflict message shows up, type in `git status` to see a list of the files that are affected. 
-2. Go to your code editor and fix the files with the merge conflicts. 
+1. After doing `git rebase master` and a merge conflict message shows up, type in `git status` to see a list of the files that are affected.
+2. Go to your code editor and fix the files with the merge conflicts.
 
 The conflict will show up like this in the file:
 
@@ -354,4 +355,3 @@ git add .
 git rebase --continue
 git push -f origin your-branch
 ```
-
