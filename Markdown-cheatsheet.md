@@ -38,6 +38,17 @@ This is a normal paragraph with a [link](http://www.link.com).
 
 ## Images
 
+#### New image component
+
+```
+<image-component cols="8" caption="Enter caption here">
+
+![image alt text](/images/image1.png)
+
+</image-component>
+```
+
+
 This generates an image:
 
 	![image alt text](images/image.png)
