@@ -202,7 +202,7 @@ To check which branch you are in at any point, you type `git branch` in the term
 Keep the branch names short and sweet, and with no spaces.
 
 2. Type in `git branch` again to make sure you're in the correct branch.
-3. Type in `npm run dev` again to run the website locally from your branch. Navigate to `localhost:3000` in your browser to see it live.
+3. Type in `yarn dev` again to run the website locally from your branch. Navigate to `localhost:8000` in your browser to see it live.
 
 ## Step 4: Updating content
 
