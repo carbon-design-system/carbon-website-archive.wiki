@@ -105,7 +105,7 @@ Once you've moved `Visual Studio Code.app` over, you should run it and accept an
 
 ![screen shot 2018-09-14 at 10 53 12 am](https://user-images.githubusercontent.com/3901764/45561062-75300600-b80c-11e8-9b7b-6e1aae63d82c.png)
 
-You can use this window to open up a specific folder on your computer that contains your project's files. For the `design-system-website` project, selecting the folder would look like:
+You can use this window to open up a specific folder on your computer that contains your project's files. For the `carbon-website` project, selecting the folder would look like:
 
 ![screen shot 2018-09-14 at 10 55 28 am](https://user-images.githubusercontent.com/3901764/45561178-b6281a80-b80c-11e8-84ff-56d534468254.png)
 
@@ -177,17 +177,17 @@ This will bring you to your personal fork of the repo.
 
 ![Terminal example](https://media.github.ibm.com/user/2212/files/a2da65f6-3fa3-11e7-9a84-c9d7ec6b5d40)
 
-5. Once it's done cloning, you can move into the cloned repo by typing `cd design-system-website`
+5. Once it's done cloning, you can move into the cloned repo by typing `cd carbon-website`
 
 ## Step 2: Install all the necessary dependencies and run the website locally
 
-1. Make sure you're in the `design-system-website` folder in your terminal, and run the command `yarn`. This will install all the necessary dependencies that the website need to run properly. This might take a while.
+1. Make sure you're in the `carbon-website` folder in your terminal, and run the command `yarn`. This will install all the necessary dependencies that the website need to run properly. This might take a while.
 - Build the website addons package. `cd packages/addons-website` and `yarn build`
 - If that was successful, you should be able to run the website locally now by going back to the root folder `cd ../../` and running the command `yarn dev`.
 - Go to the URL `http://localhost:8000` in your browser to see the website. To stop the server in the terminal, you can press `CTRL + C`.
 - You will also need to set the remote URL for your local repo, so GitHub knows that you want to connect to the original website repo. In your terminal type the following:
 
-`git remote add upstream git@github.com:carbon-design-system/design-system-website.git`
+`git remote add upstream git@github.com:carbon-design-system/carbon-website.git`
 
 ## Step 3: Creating and working from a branch
 
@@ -210,7 +210,7 @@ Keep the branch names short and sweet, and with no spaces.
 
 ## Step 4: Updating content
 
-1. Open up your code editor, and open up the `design-system-website` folder in your editor.
+1. Open up your code editor, and open up the `carbon-website` folder in your editor.
 2. All the content for the website is inside `src/content`. Navigate to the file you want to update and make some changes. Once you save the file, you will see the content being updated automatically in your browser.
 3. Once you're happy with the changes you have done, go back to your terminal and press `CTRL + C` to stop the server.
 
@@ -236,7 +236,7 @@ Keep the branch names short and sweet, and with no spaces.
 
 ![Terminal example 4](https://media.github.ibm.com/user/2212/files/7ef46cf0-3fa7-11e7-9b88-bc9b0b290961)
 
-6. Go to the [Design system website repo](https://github.com/carbon-design-system/design-system-website), and you should see your branch pop up on the front page.
+6. Go to the [Design system website repo](https://github.com/carbon-design-system/carbon-website), and you should see your branch pop up on the front page.
 
 ![Branch example](https://media.github.ibm.com/user/2212/files/c113d87c-3fa8-11e7-9f5c-051070e719bf)
 
