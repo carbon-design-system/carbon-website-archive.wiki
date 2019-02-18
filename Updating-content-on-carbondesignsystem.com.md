@@ -224,7 +224,9 @@ Keep the branch names short and sweet, and with no spaces.
 
 ![Terminal example 2](https://media.github.ibm.com/user/2212/files/121033e4-3fa7-11e7-89c4-aa8ba5b30aeb)
 
-4. After adding, you need to **commit** your changes and add a [commit message](https://gist.github.com/stephenparish/9941e89d80e2bc58a153#format-of-the-commit-message) explaining what changes you've done. Make sure your commit message is descriptive and preferrably follows the `<type>(<scope>): <subject>` format, (ie `fix (typography-productive): typo in chart`.
+4. After adding, you need to **commit** your changes and add a [commit message](https://gist.github.com/stephenparish/9941e89d80e2bc58a153#format-of-the-commit-message) explaining what changes you've done. 
+
+Make sure your commit message is descriptive and preferably follows the `<type>(<scope>): <subject>` format. For example, `fix (typography-productive): typo in chart`.
 
 `git commit -m "Your commit message here"`
 
