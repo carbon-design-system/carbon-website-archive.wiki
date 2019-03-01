@@ -158,7 +158,7 @@ Spec lines have a 1px thickness and flat ends. To add endings to an open path in
 |-------------------|---------|---------|---------|
 | Magenta text         | #d12765 | - | Mono, 12/0.75 |
 | Magenta lines        | #d12765 | Height and width measurements for a component as well as key elements within a component such as row height and icons. | 1px stroke |
-| Teal text | #007d79 | - | 12/0.75 |
+| Teal text | #007d79 | - | Mono, 12/0.75 |
 | Teal lines| #009e9a | - | 1px stroke |
 | Teal overlay  | #87eded @ 50% opacity | External padding/margin as well as internal spacing between component elements. |  - |
 | Purple blocks and lines | #8a3ffc| Spacing of units in components. |  - |
