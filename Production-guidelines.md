@@ -156,11 +156,11 @@ Spec lines have a 1px thickness and flat ends. To add endings to an open path in
 
 | ITEM              | COLOR   | PURPOSE |  PX/REM | 
 |-------------------|---------|---------|---------|
-| Pink lines        | #ff00ff | Height and width measurements for a component as well as key elements within a component such as row height | - |
-| Pink text         | #ff00ff | - | 10/0.625 |
-| Green blocks  | #00ff80 @ 40% opacity | Internal edge padding/margin, and internal spacing between component elements |  - |
-| Green text & lines| #007d7d | - | 10/0.625 |
-| Blue blocks   | #00ffff @ 40% opacity| External padding/margin, and can also be used internally if there are too many overlapping green blocks |  - |
-| Blue text & lines | #007d7d |  - |10/0.625 |
+| Magenta text         | Magenta 60 (#d12765) | - | Mono, 12/0.75 |
+| Magenta lines        | Magenta 60 (#d12765) | Height and width measurements for a component as well as key elements within a component such as row height and icons. | 1px stroke |
+| Teal text | Teal 60 (#007d79) | - | 12/0.75 |
+| Teal lines| Teal 50 (#009e9a)) | - | 1px stroke |
+| Teal overlay  | Teal 20 (#87eded @ 50% opactiy) | External padding/margin as well as internal spacing between component elements. |  - |
+| Purple blocks and lines | Purple 60 (#8a3ffc)| Spacing of units in components. |  - |
 
 ![spec-example-2](https://media.github.ibm.com/user/10073/files/a904866e-af60-11e7-8670-58f746994978)
