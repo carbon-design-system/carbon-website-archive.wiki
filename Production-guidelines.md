@@ -163,7 +163,5 @@ Spec lines have a 1px thickness and flat ends. To add endings to an open path in
 | Teal overlay  | #87eded @ 50% opacity | External padding/margin as well as internal spacing between component elements. |  - |
 | Purple blocks and lines | #8a3ffc| Spacing of units in components. |  - |
 
-![spec-example-2](https://media.github.ib![](/Users/laurenmarierice/Desktop/spec-example-2.png )m.com/user/10073/files/a904866e-af60-11e7-8670-58f746994978)
-
-(/Users/laurenmarierice/Desktop/spec-example-2.png)
+![spec-example-2](https://media.github.ib![]m.com/user/10073/files/a904866e-af60-11e7-8670-58f746994978)
 
