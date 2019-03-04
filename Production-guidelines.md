@@ -142,8 +142,8 @@ Keep as many spec lines and measurements outside the component as possible for e
 
 | PROPERTY                | SPACING (PX) | 
 |-------------------------|--------------|
-| Spec line & component   | 6            |
-| Measurement & spec line | 4            |
+| Spec line & component   | 4            |
+| Measurement & spec line | 2            |
 
 ![button spec lines.png](https://images.zenhubusercontent.com/5bbba771387e41362246f3dc/02952eee-5b0c-484c-a5c3-64e872298b35)
 
