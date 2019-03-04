@@ -144,6 +144,7 @@ Keep as many spec lines and measurements outside the component as possible for e
 |-------------------------|--------------|
 | Spec line & component   | 6            |
 | Measurement & spec line | 4            |
+
 ![button spec lines.png](https://images.zenhubusercontent.com/5bbba771387e41362246f3dc/02952eee-5b0c-484c-a5c3-64e872298b35)
 
 Spec lines have a 1px thickness and flat ends. To add endings to an open path in Sketch, go to the Borders section in the right-side panel, click the gear icon and select the flat end option for both the start and end arrow dropdown menus. 
