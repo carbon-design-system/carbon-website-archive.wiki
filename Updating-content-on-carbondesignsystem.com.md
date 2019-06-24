@@ -1,4 +1,4 @@
-## **Table of contents:**
+## **Table of contents**
 
 - **[Step 0: Setup your machine](#step-0-setup-your-machine)**
   - [Install Homebrew](#install-homebrew)
