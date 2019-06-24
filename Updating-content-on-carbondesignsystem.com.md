@@ -258,11 +258,7 @@ Switch back to your branch, and **add** and **commit** the changes you made.
 `git pull upstream master`
 
 4. Your local repo is now up to date.
-5. Switch back to your branch `git checkout -b your-branch-name`, and run `git rebase master` to update the branch. If there are no merge conflicts then you can keep working in the branch. If however, there are merge conflicts, don't panic..
-
-![dont panic](https://media.giphy.com/media/26FPprQc9vjdsqbdu/giphy.gif?response_id=5924660cea17eb890361d9c9)
-
-..because here is the solution!
+5. Switch back to your branch `git checkout -b your-branch-name`, and run `git rebase master` to update the branch. If there are no merge conflicts then you can keep working in the branch. If however, there are merge conflicts, follow the next steps.
 
 #### Dealing with merge conflicts
 
@@ -304,7 +300,6 @@ Make sure that you have a separate branch for each pull request you want to make
 3. Your `master` branch is now updated, and you can create a new branch by typing in `git checkout -b your-new-branch-name`.
 4. You're now good to go!
 
-![victory](https://media.giphy.com/media/9wcu6Tr1ecmxa/giphy.gif?response_id=5924668f1be530410af4f504)
 
 ## Terminal Cheatsheet
 
