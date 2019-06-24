@@ -1,24 +1,24 @@
 ## **Table of contents**
 
-- **[Step 0: Setup your machine](#step-0-setup-your-machine)**
+- **[Step 1: Setup your machine](#step-0-setup-your-machine)**
   - [Install Homebrew](#install-homebrew)
   - [Install Yarn](#install-yarn)
   - [[Optional] Install VS Code](#optional-install-vs-code)
-- **[Step 1: Get a local version of the GitHub repo on your computer](#step-1-get-a-local-version-of-the-github-repo-on-your-computer)**
+- **[Step 2: Get a local version of the GitHub repo on your computer](#step-1-get-a-local-version-of-the-github-repo-on-your-computer)**
   - [Deleting a repo](#deleting-a-repo)
   - [Forking and cloning a repo](#forking-and-cloning-a-repo)
-- **[Step 2: Install all the necessary dependencies and run the website locally](#step-2-install-all-the-necessary-dependencies-and-run-the-website-locally)**
-- **[Step 3: Creating and working from a branch](#step-3-creating-and-working-from-a-branch)**
+- **[Step 3: Install all the necessary dependencies and run the website locally](#step-2-install-all-the-necessary-dependencies-and-run-the-website-locally)**
+- **[Step 4: Creating and working from a branch](#step-3-creating-and-working-from-a-branch)**
   - [Check which branch you're currently in](#check-which-branch-youre-currently-in)
   - [Create a new branch](#create-a-new-branch)
-- **[Step 4: Updating content](#step-4-updating-content)**
-- **[Step 5: Creating a Pull Request](#step-5-creating-a-pull-request)**
-- **[Step 6: Updating your repo and your branch](#step-6-updating-your-repo-and-your-branch)**
+- **[Step 5: Updating content](#step-4-updating-content)**
+- **[Step 6: Creating a Pull Request](#step-5-creating-a-pull-request)**
+- **[Step 7: Updating your repo and your branch](#step-6-updating-your-repo-and-your-branch)**
   - [Dealing with merge conflicts](#dealing-with-merge-conflicts)
-- **[Step 7: Making more changes](#step-7-making-more-changes)**
+- **[Step 8: Making more changes](#step-7-making-more-changes)**
 - **[Terminal cheatsheet](#terminal-cheatsheet)**
 
-## Step 0: Setup your machine
+## Step 1: Setup your machine
 
 Before getting started, you will need to install some of the tools we use to build the website. These tools also can be used to contribute to some of our other projects, as well! To start off, you'll want to install a version of Node.js `npm`, and `yarn`. These are the powerhouse tools that drive most of the work we do in JavaScript.
 
@@ -135,7 +135,7 @@ Using the `GITHUB PULL REQUESTS` section, you can view all the Pull Requests on 
 
 If you would like to view the changes on your computer, you can click the `Checkout` button for it to checkout the specific Pull Request that you are viewing. Clicking this button will allow you to view all the changed files on your machine by going back to the explorer tab (first icon from the top). When you're done looking at the changes, you can re-visit the Pull Request you checked out and click `Exit Review Mode`.
 
-## Step 1: Get a local version of the GitHub repo on your computer
+## Step 2: Get a local version of the GitHub repo on your computer
 
 If you already have the repo forked, but you suspect that it is very out of date, then the easiest solution is to delete it both on your computer and from your GitHub profile and then re-fork it.
 
@@ -171,7 +171,7 @@ This will bring you to your personal fork of the repo.
 
 5. Once it's done cloning, you can move into the cloned repo by typing `cd carbon-website`
 
-## Step 2: Install all the necessary dependencies and run the website locally
+## Step 3: Install all the necessary dependencies and run the website locally
 
 1. Make sure you're in the `carbon-website` folder in your terminal, and run the command `yarn`. This will install all the necessary dependencies that the website need to run properly. This might take a while.
 - Build the website addons package. `cd packages/addons-website` and `yarn build`
@@ -181,7 +181,7 @@ This will bring you to your personal fork of the repo.
 
 `git remote add upstream git@github.com:carbon-design-system/carbon-website.git`
 
-## Step 3: Creating and working from a branch
+## Step 4: Creating and working from a branch
 
 Before you make a change or content update, you need to make sure that you're working in a branch. By default after cloning a repo you're going to be in the `master` branch.
 
@@ -200,13 +200,13 @@ Keep the branch names short and sweet, and with no spaces.
 2. Type in `git branch` again to make sure you're in the correct branch.
 3. Type in `yarn dev` again to run the website locally from your branch. Navigate to `localhost:8000` in your browser to see it live.
 
-## Step 4: Updating content
+## Step 5: Updating content
 
 1. Open up your code editor, and open up the `carbon-website` folder in your editor.
 2. All the content for the website is inside `src/content`. Navigate to the file you want to update and make some changes. Once you save the file, you will see the content being updated automatically in your browser.
 3. Once you're happy with the changes you have done, go back to your terminal and press `CTRL + C` to stop the server.
 
-## Step 5: Creating a Pull Request
+## Step 6: Creating a Pull Request
 
 1. In your terminal, make sure you're in the correct branch by typing `git branch`.
 2. To see a list of the changes you've made, type in `git status`.
@@ -238,7 +238,7 @@ Keep the branch names short and sweet, and with no spaces.
 8. Fill out the title of your pull request, and write a description of the changes you've done, and then click **Create pull request**.
 9. Your PR is now ready to be reviewed! Once it's reviewed and someone presses **Squash and merge** the contents of your branch will be merged into the master branch.
 
-## Step 6: Updating your repo and your branch
+## Step 7: Updating your repo and your branch
 
 Before making any changes, you should always make sure that your local repo is up to date with the original repo. To do this, do following in the terminal:
 
@@ -295,7 +295,7 @@ Then move on with the rebasing by typing in `git rebase --continue`. If there ar
 
 4. Once all the conflicts are resolved, then run the command `git push -f origin your-branch-name` to update your pull request.
 
-## Step 7: Making more changes
+## Step 8: Making more changes
 
 Make sure that you have a separate branch for each pull request you want to make. This means that once a PR is merged, you'll need to create a new branch if you want to update more content.
 
