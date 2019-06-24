@@ -1,11 +1,3 @@
-**Forks, branches, pull requests, merge conflicts..** These are all words that can make any developer go:
-
-![help](https://media.giphy.com/media/l3q2Ph0I1osaagoQE/giphy.gif)
-
-So don't feel bad about feeling a bit overwhelmed! Hopefully these instructions will make this process a bit smoother for everyone. Let's dive in!
-
-![go time](https://media.giphy.com/media/yaR8Dux1s0fAI/giphy.gif?response_id=5924651c8251e39f11e838c1)
-
 ## **Table of contents:**
 
 - **[Step 0: Setup your machine](#step-0-setup-your-machine)**
