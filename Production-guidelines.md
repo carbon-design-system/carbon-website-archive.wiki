@@ -27,8 +27,8 @@ For anyone interested in contributing to the Carbon Design System website, we fo
 The website is written in markdown, which makes it easy for anyone to contribute content in a systematic way. If you are not familiar with markdown, check out Carbon's handy markdown styling [cheatsheet](https://github.com/carbon-design-system/carbon-website/wiki/Markdown-cheatsheet).
 
 - Use sentence case except when referencing components. 
-- Components are proper nouns and therefore written in Title Case. 
-- Convey a friendly tone as you are writing content and avoid sounding too harsh or directive. 
+- Component names should be written in sentence case, e.g. `Content switcher` and `Data table`.
+- Aim for a friendly and encouraging tone. 
 
 > **Pro-tip**: Remember to use _quotation marks_ (“ ”) instead of _inch marks_ (" ") 
 
@@ -90,7 +90,7 @@ Images are named using the format: `page-name-tabname-#.png`
 
 **Examples:** 
 
-Components > Data Table > Usage tab
+Components > Data table > Usage tab
 
 - `data-table-usage-1.png`
 
