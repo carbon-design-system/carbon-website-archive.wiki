@@ -26,9 +26,11 @@ For anyone interested in contributing to the Carbon Design System website, we fo
 
 The website is written in markdown, which makes it easy for anyone to contribute content in a systematic way. If you are not familiar with markdown, check out Carbon's handy markdown styling [cheatsheet](https://github.com/carbon-design-system/carbon-website/wiki/Markdown-cheatsheet).
 
-- Use sentence case except when referencing components. 
-- Component names should be written in sentence case, e.g. `Content switcher` and `Data table`.
-- Aim for a friendly and encouraging tone. 
+- Aim for a friendly and encouraging tone.
+- Speak directly to the user. You can use the second person pronoun ("you").
+- Keep sentences and paragraphs short and focused.
+- Be clear and concise by removing unnecessary words. The more concise the text, the easier it is for all users to understand.
+- Use sentence case for everything, including component names, e.g. `Content switcher` and `Data table`.
 
 > **Pro-tip**: Remember to use _quotation marks_ (“ ”) instead of _inch marks_ (" ") 
 
