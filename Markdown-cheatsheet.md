@@ -114,10 +114,3 @@ Blocks of code are fenced by lines with three back-ticks
 	
 ``` 
 
-
-## Other
-
-
-Add custom component by adding this div:
-
-`<div data-insert-component="ComponentName"></div>`
