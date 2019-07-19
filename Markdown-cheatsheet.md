@@ -7,9 +7,9 @@ This is a page template that you can use to style a new page to the Carbon Desig
 
 **This is the styling for the bold intro paragraph at the top of the page. _This item is blue_.**
 
-	## This generates an H2 heading with an underline
+	## This generates an H2 heading 
 	
-	### This generates an H3 heading (blue).
+	### This generates an H3 heading 
 	
 	#### This generates an H4 heading. 
 	
@@ -21,9 +21,9 @@ This is a page template that you can use to style a new page to the Carbon Desig
 	
 	> This is a block quote.
 	
-## This generates an H2 heading with an underline
+## This generates an H2 heading 
 	
-### This generates an H3 heading (blue).
+### This generates an H3 heading 
 	
 #### This generates an H4 heading. 
 	
